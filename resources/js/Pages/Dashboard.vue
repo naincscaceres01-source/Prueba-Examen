@@ -10,7 +10,7 @@ import { Head } from '@inertiajs/vue3';
         <v-container fluid class="pa-6">
             <v-row>
                 <v-col cols="12">
-                    <h1 class="text-h5 font-weight-bold mb-1 text-white">Bienvenido 👋</h1>
+                    <h1 class="text-h5 font-weight-bold mb-1 text-white">Bienvenido al Sistema Educativo</h1>
                     <p class="text-medium-emphasis">Usa el menú lateral para navegar entre Estudiantes y Facultades.</p>
                 </v-col>
 

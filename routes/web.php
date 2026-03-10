@@ -3,6 +3,8 @@
 use App\Http\Controllers\ProfileController;
 use App\Http\Controllers\StudentController;
 use App\Http\Controllers\FacultyController;
+use App\Http\Controllers\CourseController;
+use App\Http\Controllers\EnrollmentController;
 use Illuminate\Support\Facades\Route;
 use Inertia\Inertia;
 
@@ -21,6 +23,8 @@ Route::middleware(['auth', 'verified'])->group(function () {
 
     Route::resource('students', StudentController::class);
     Route::resource('faculties', FacultyController::class);
+    Route::resource('courses', CourseController::class);
+    Route::resource('enrollments', EnrollmentController::class);
 });
 
 require __DIR__.'/auth.php';

@@ -8,6 +8,8 @@ const drawer = ref(true)
 const navItems = [
     { title: 'Estudiantes', icon: 'mdi-account-school', href: '/students' },
     { title: 'Facultades', icon: 'mdi-domain', href: '/faculties' },
+    { title: 'Cursos', icon: 'mdi-book-open-variant', href: '/courses' },
+    { title: 'Inscripciones', icon: 'mdi-clipboard-list', href: '/enrollments' },
 ]
 
 function isActive(href) {
